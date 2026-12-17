@@ -1,4 +1,4 @@
-"""Three-word outage alert, first draft for the parenthetical punch.
+"""Three-word outage alert, revised for the parenthetical punch.
 
 Exactly three words up front, then the brief reason in brackets:
 the cleanup script did its job a little too well. Under the
